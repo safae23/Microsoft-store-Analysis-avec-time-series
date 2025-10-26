@@ -9,12 +9,12 @@ Le notebook présente tout le pipeline d’analyse : de la **préparation des do
 
 ## Technologies et bibliothèques utilisées
 
-🐍 **Python 3.x**
-📊 **Pandas**, **NumPy** — manipulation et nettoyage des données
-📈 **Matplotlib**, **Seaborn**, **Plotly** — visualisations dynamiques et statistiques
-🧠 **Statsmodels**, **Prophet**, **ARIMA** — modélisation des séries temporelles
-🧮 **Scikit-learn** — préparation, normalisation et évaluation des modèles
-📓 **Jupyter Notebook** — environnement d’expérimentation et de présentation
+- **Python 3.x**
+- **Pandas**, **NumPy** — manipulation et nettoyage des données
+- **Matplotlib**, **Seaborn**, **Plotly** — visualisations dynamiques et statistiques
+- **Statsmodels**, **Prophet**, **ARIMA** — modélisation des séries temporelles
+- **Scikit-learn** — préparation, normalisation et évaluation des modèles
+- **Jupyter Notebook** — environnement d’expérimentation et de présentation
 
 ---
 
